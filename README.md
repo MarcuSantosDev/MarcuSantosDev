@@ -77,10 +77,10 @@ Ao longo da minha trajetória, trabalhei com diferentes tecnologias, com foco em
     alt="Git, GitHub, GitLab, Docker, Postman, IntelliJ IDEA, VS Code e Maven"
   />
   <img
-    height="38"
-    src="https://cdn.simpleicons.org/dbeaver/382923"
-    alt="DBeaver"
-  />
+  height="38"
+  src="https://img.shields.io/badge/DBeaver-382923?style=for-the-badge&logo=dbeaver&logoColor=white"
+  alt="DBeaver"
+/>
 </div>
 
 <br />
