@@ -73,15 +73,9 @@ Ao longo da minha trajetória, trabalhei com diferentes tecnologias, com foco em
 
 <div align="left">
   <img
-    height="38"
-    src="https://skillicons.dev/icons?i=git,github,gitlab,docker,postman,idea,vscode,maven"
-    alt="Git, GitHub, GitLab, Docker, Postman, IntelliJ IDEA, VS Code e Maven"
-  />
-  <img
-  width="38"
   height="38"
-  src="https://cdn.simpleicons.org/dbeaver/FFFFFF"
-  alt="DBeaver"
+  src="https://skillicons.dev/icons?i=git,github,gitlab,docker,postman,idea,vscode,maven,trello,clickup"
+  alt="Git, GitHub, GitLab, Docker, Postman, IntelliJ IDEA, VS Code, Maven, Trello e ClickUp"
 />
 </div>
 
