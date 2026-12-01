@@ -3,7 +3,10 @@
 <h2 align="center">&lt;Olá, eu sou o MarcusDev /&gt;</h2>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=Java+Back-End+Developer;Spring+Boot+%7C+JPA+%7C+REST+API" alt="Animação de apresentação" />
+  <img
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=Back-End+Developer;Java+%7C+Spring+Boot+%7C+JPA;Python+%7C+REST+API+%7C+Django"
+    alt="Back-End Developer | Java, Spring Boot, JPA | Python, REST API, Django"
+  />
 </div>
 
 <br/>
