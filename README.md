@@ -71,13 +71,23 @@ Ao longo da minha trajetória, trabalhei com diferentes tecnologias, com foco em
 
 ### 🛠️ Ferramentas
 
-<div align="left">
+<p>
   <img
-  height="38"
-  src="https://skillicons.dev/icons?i=git,github,gitlab,docker,postman,idea,vscode,maven,trello,clickup"
-  alt="Git, GitHub, GitLab, Docker, Postman, IntelliJ IDEA, VS Code, Maven, Trello e ClickUp"
-/>
-</div>
+    height="38"
+    src="https://skillicons.dev/icons?i=git,github,gitlab,docker,postman,idea,vscode,maven"
+    alt="Git, GitHub, GitLab, Docker, Postman, IntelliJ IDEA, VS Code e Maven"
+  />
+  <img
+    height="38"
+    src="https://cdn.simpleicons.org/trello/0052CC"
+    alt="Trello"
+  />
+  <img
+    height="38"
+    src="https://cdn.simpleicons.org/clickup/7B68EE"
+    alt="ClickUp"
+  />
+</p>
 
 <br />
 
