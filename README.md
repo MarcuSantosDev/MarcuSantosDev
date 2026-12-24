@@ -32,8 +32,6 @@ Ao longo da minha trajetória, trabalhei com diferentes tecnologias, com foco em
 </p>
 <br />
 
-<hr />
-
 ### 💻 Tech Stack
 
 <div align="left">
