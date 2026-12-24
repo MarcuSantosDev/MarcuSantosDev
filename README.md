@@ -1,4 +1,4 @@
- <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=007396&height=100&section=header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=007396&height=100&section=header" />
 
 <h2 align="center">&lt;Olá, eu sou o MarcusDev /&gt;</h2>
 
@@ -66,6 +66,18 @@ Ao longo da minha trajetória, trabalhei com diferentes tecnologias, com foco em
 <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger / OpenAPI" />
 <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
 
+</div>
+
+<br />
+
+---
+
+### ☁️ Deploy
+
+<div align="left">
+  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
+  <img src="https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white" alt="Render" />
+  <img src="https://img.shields.io/badge/Fly.io-7B3FE4?style=for-the-badge&logo=flydotio&logoColor=white" alt="Fly.io" />
 </div>
 
 <br />
